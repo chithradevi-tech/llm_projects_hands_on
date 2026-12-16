@@ -243,7 +243,7 @@ Conversation Memory: Not Implemented
 11. Session State
 
 ## 11. Architecture
-
+```text
 Streamlit Frontend
         |
         v
@@ -260,6 +260,7 @@ Qwen3:4B
         |
         v
 Generated Response
+```
 
 ## 12. Future Improvements
 
